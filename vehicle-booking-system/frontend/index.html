@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle Booking System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Vehicle Booking System</h1>
+        <nav>
+            <ul>
+                <li><a href="pages/login.html">Login</a></li>
+                <li><a href="pages/dashboard.html">Dashboard</a></li>
+                <li><a href="pages/booking.html">Book a Vehicle</a></li>
+                <li><a href="pages/payment.html">Payment</a></li>
+                <li><a href="pages/profile.html">Profile</a></li>
+                <li><a href="pages/history.html">Booking History</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section>
+            <h2>Book Your Vehicle</h2>
+            <form id="bookingForm">
+                <label for="vehicleType">Select Vehicle Type:</label>
+                <select id="vehicleType" name="vehicleType">
+                    <option value="car">Car</option>
+                    <option value="motor">Motor</option>
+                </select>
+                
+                <label for="pickupLocation">Pickup Location:</label>
+                <input type="text" id="pickupLocation" name="pickupLocation" required>
+                
+                <label for="dropoffLocation">Drop-off Location:</label>
+                <input type="text" id="dropoffLocation" name="dropoffLocation" required>
+                
+                <label for="pickupDate">Pickup Date:</label>
+                <input type="date" id="pickupDate" name="pickupDate" required>
+                
+                <label for="dropoffDate">Drop-off Date:</label>
+                <input type="date" id="dropoffDate" name="dropoffDate" required>
+                
+                <button type="submit">Book Now</button>
+            </form>
+        </section>
+        
+        <section>
+            <h2>Promotions</h2>
+            <div id="promoSection">
+                <p>No current promotions available.</p>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2023 Vehicle Booking System. All rights reserved.</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

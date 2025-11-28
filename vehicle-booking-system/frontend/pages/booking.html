@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Page</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Vehicle Booking System</h1>
+        <form id="bookingForm">
+            <label for="vehicleType">Select Vehicle Type:</label>
+            <select id="vehicleType" name="vehicleType" required>
+                <option value="car">Car</option>
+                <option value="motor">Motor</option>
+            </select>
+
+            <label for="pickupLocation">Pickup Location:</label>
+            <input type="text" id="pickupLocation" name="pickupLocation" required>
+
+            <label for="dropoffLocation">Dropoff Location:</label>
+            <input type="text" id="dropoffLocation" name="dropoffLocation" required>
+
+            <label for="pickupDate">Pickup Date:</label>
+            <input type="date" id="pickupDate" name="pickupDate" required>
+
+            <label for="pickupTime">Pickup Time:</label>
+            <input type="time" id="pickupTime" name="pickupTime" required>
+
+            <button type="submit">Book Now</button>
+        </form>
+
+        <div id="bookingConfirmation" style="display:none;">
+            <h2>Booking Confirmation</h2>
+            <p>Your booking has been confirmed!</p>
+        </div>
+    </div>
+
+    <script src="../js/booking.js"></script>
+</body>
+</html>
